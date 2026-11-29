@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T09:32:23.039694+00:00",
+ "updated_at": "2026-11-29T18:14:48.479837+00:00",
  "summary": {
   "picks": 33,
   "wins": 23,
@@ -10,6 +10,33 @@
   "units": 33.97
  },
  "picks": [
+  {
+   "id": "427",
+   "published_at": "2026-11-29T18:14:21Z",
+   "kickoff": "2026-11-29T19:00:00Z",
+   "kind": "simple",
+   "price": 1.65,
+   "stake": 4,
+   "prob": 0.5734,
+   "free": true,
+   "result": null,
+   "legs": [
+    {
+     "home": "Coritiba",
+     "away": "Flamengo",
+     "league": "Brasileiro Serie A",
+     "market": "Resultado del partido",
+     "outcome": "2",
+     "price": 1.65,
+     "label": "Gana Flamengo",
+     "mtype": "1x2",
+     "handicap": 0.0,
+     "sport": "soccer",
+     "score": null
+    }
+   ],
+   "analysis": "⚠️ <b>En contra:</b>\n• Paga algo menos que la cuota justa (1.74).\nProbabilidad estimada: 57,3%. Para no perder a esta cuota se necesita 60,6%."
+  },
   {
    "id": "423",
    "published_at": "2026-11-28T12:52:23Z",
