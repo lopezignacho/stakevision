@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-11-29T01:41:32.827568+00:00",
+ "updated_at": "2026-11-29T09:32:23.039694+00:00",
  "summary": {
-  "picks": 32,
-  "wins": 22,
+  "picks": 33,
+  "wins": 23,
   "losses": 8,
-  "hit_rate": 0.7333,
-  "yield": 0.3068,
+  "hit_rate": 0.7419,
+  "yield": 0.3205,
   "avg_odds": 1.78,
-  "units": 31.29
+  "units": 33.97
  },
  "picks": [
   {
@@ -19,7 +19,7 @@
    "stake": 4,
    "prob": 0.5685,
    "free": true,
-   "result": null,
+   "result": "W",
    "legs": [
     {
      "home": "FC Cincinnati",
@@ -32,7 +32,10 @@
      "mtype": "totals",
      "handicap": 3.5,
      "sport": "soccer",
-     "score": null
+     "score": [
+      1,
+      0
+     ]
     }
    ],
    "analysis": "⚠️ <b>En contra:</b>\n• Paga algo menos que la cuota justa (1.76).\nProbabilidad estimada: 56,9%. Para no perder a esta cuota se necesita 59,9%."
