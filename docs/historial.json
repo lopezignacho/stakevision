@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-11-29T18:14:48.479837+00:00",
+ "updated_at": "2026-11-30T00:20:10.302258+00:00",
  "summary": {
-  "picks": 33,
+  "picks": 34,
   "wins": 23,
-  "losses": 8,
-  "hit_rate": 0.7419,
-  "yield": 0.3205,
+  "losses": 9,
+  "hit_rate": 0.7188,
+  "yield": 0.2725,
   "avg_odds": 1.78,
-  "units": 33.97
+  "units": 29.97
  },
  "picks": [
   {
@@ -19,7 +19,7 @@
    "stake": 4,
    "prob": 0.5734,
    "free": true,
-   "result": null,
+   "result": "L",
    "legs": [
     {
      "home": "Coritiba",
@@ -32,7 +32,10 @@
      "mtype": "1x2",
      "handicap": 0.0,
      "sport": "soccer",
-     "score": null
+     "score": [
+      2,
+      2
+     ]
     }
    ],
    "analysis": "⚠️ <b>En contra:</b>\n• Paga algo menos que la cuota justa (1.74).\nProbabilidad estimada: 57,3%. Para no perder a esta cuota se necesita 60,6%."
