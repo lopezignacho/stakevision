@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T07:09:33.792753+00:00",
+ "updated_at": "2026-12-04T15:58:13.438711+00:00",
  "summary": {
   "picks": 34,
   "wins": 23,
@@ -10,6 +10,33 @@
   "units": 29.97
  },
  "picks": [
+  {
+   "id": "441",
+   "published_at": "2026-12-04T15:58:03Z",
+   "kickoff": "2026-12-04T19:30:00.000Z",
+   "kind": "simple",
+   "price": 1.78,
+   "stake": 3,
+   "prob": 0.5679,
+   "free": true,
+   "result": null,
+   "legs": [
+    {
+     "home": "Bayern Munich",
+     "away": "SC Paderborn 07",
+     "league": "Alemania · Bundesliga",
+     "market": "Más/Menos Tiempo Completo",
+     "outcome": "Más",
+     "price": 1.78,
+     "label": "Más de 4 goles (si hay 4 justos, se devuelve)",
+     "mtype": "totals",
+     "handicap": 4.0,
+     "sport": "soccer",
+     "score": null
+    }
+   ],
+   "analysis": "✅ <b>A favor:</b>\n• Cuota en línea con la justa (1.76): no hay regalo de la casa, la decisión se apoya en la forma de los equipos.\nProbabilidad estimada: 56,8%. Para no perder a esta cuota se necesita 56,2%."
+  },
   {
    "id": "427",
    "published_at": "2026-11-29T18:14:21Z",
