@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-04T15:59:34.537307+00:00",
+ "updated_at": "2026-12-04T23:01:52.158606+00:00",
  "summary": {
-  "picks": 34,
+  "picks": 35,
   "wins": 23,
-  "losses": 9,
-  "hit_rate": 0.7188,
-  "yield": 0.2725,
+  "losses": 10,
+  "hit_rate": 0.697,
+  "yield": 0.2387,
   "avg_odds": 1.78,
-  "units": 29.97
+  "units": 26.97
  },
  "picks": [
   {
@@ -19,7 +19,7 @@
    "stake": 3,
    "prob": 0.5679,
    "free": true,
-   "result": null,
+   "result": "L",
    "legs": [
     {
      "home": "Bayern Munich",
@@ -32,7 +32,10 @@
      "mtype": "totals",
      "handicap": 4.0,
      "sport": "soccer",
-     "score": null
+     "score": [
+      1,
+      0
+     ]
     }
    ],
    "analysis": "✅ <b>A favor:</b>\n• Cuota en línea con la justa (1.76): no hay regalo de la casa, la decisión se apoya en la forma de los equipos.\nProbabilidad estimada: 56,8%. Para no perder a esta cuota se necesita 56,2%."
