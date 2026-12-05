@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T04:14:02.852080+00:00",
+ "updated_at": "2026-12-05T13:27:48.463324+00:00",
  "summary": {
   "picks": 35,
   "wins": 23,
@@ -10,6 +10,33 @@
   "units": 26.97
  },
  "picks": [
+  {
+   "id": "447",
+   "published_at": "2026-12-05T13:27:42Z",
+   "kickoff": "2026-12-05T16:00:00.000Z",
+   "kind": "simple",
+   "price": 1.9,
+   "stake": 3,
+   "prob": 0.5207,
+   "free": true,
+   "result": null,
+   "legs": [
+    {
+     "home": "TSV Hartberg",
+     "away": "Grazer AK 1902",
+     "league": "Austria · Bundesliga",
+     "market": "Resultado Tiempo Completo",
+     "outcome": "1",
+     "price": 1.9,
+     "label": "Gana TSV Hartberg",
+     "mtype": "1x2",
+     "handicap": 0.0,
+     "sport": "soccer",
+     "score": null
+    }
+   ],
+   "analysis": "⚠️ <b>En contra:</b>\n• Paga algo menos que la cuota justa (1.92).\nProbabilidad estimada: 52,1%. Para no perder a esta cuota se necesita 52,6%."
+  },
   {
    "id": "441",
    "published_at": "2026-12-04T15:58:03Z",
