@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-05T13:29:05.940088+00:00",
+ "updated_at": "2026-12-05T21:26:10.140065+00:00",
  "summary": {
-  "picks": 35,
+  "picks": 36,
   "wins": 23,
-  "losses": 10,
-  "hit_rate": 0.697,
-  "yield": 0.2387,
+  "losses": 11,
+  "hit_rate": 0.6765,
+  "yield": 0.2066,
   "avg_odds": 1.78,
-  "units": 26.97
+  "units": 23.97
  },
  "picks": [
   {
@@ -19,7 +19,7 @@
    "stake": 3,
    "prob": 0.5207,
    "free": true,
-   "result": null,
+   "result": "L",
    "legs": [
     {
      "home": "TSV Hartberg",
@@ -32,7 +32,10 @@
      "mtype": "1x2",
      "handicap": 0.0,
      "sport": "soccer",
-     "score": null
+     "score": [
+      1,
+      2
+     ]
     }
    ],
    "analysis": "⚠️ <b>En contra:</b>\n• Paga algo menos que la cuota justa (1.92).\nProbabilidad estimada: 52,1%. Para no perder a esta cuota se necesita 52,6%."
