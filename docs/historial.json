@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T05:06:37.670278+00:00",
+ "updated_at": "2026-12-09T18:54:43.046865+00:00",
  "summary": {
   "picks": 36,
   "wins": 23,
@@ -10,6 +10,33 @@
   "units": 23.97
  },
  "picks": [
+  {
+   "id": "463",
+   "published_at": "2026-12-09T18:54:34Z",
+   "kickoff": "2026-12-09T20:00:00.000Z",
+   "kind": "simple",
+   "price": 1.67,
+   "stake": 4,
+   "prob": 0.5954,
+   "free": true,
+   "result": null,
+   "legs": [
+    {
+     "home": "Liverpool FC",
+     "away": "FC Porto",
+     "league": "Champions League",
+     "market": "Más/Menos Tiempo Completo",
+     "outcome": "Menos",
+     "price": 1.67,
+     "label": "Menos de 3.5 goles",
+     "mtype": "totals",
+     "handicap": 3.5,
+     "sport": "soccer",
+     "score": null
+    }
+   ],
+   "analysis": "⚠️ <b>En contra:</b>\n• Paga algo menos que la cuota justa (1.68).\nProbabilidad estimada: 59,5%. Para no perder a esta cuota se necesita 59,9%."
+  },
   {
    "id": "447",
    "published_at": "2026-12-05T13:27:42Z",
