@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T06:07:49.652074+00:00",
+ "updated_at": "2026-12-11T16:59:11.237701+00:00",
  "summary": {
   "picks": 38,
   "wins": 24,
@@ -10,6 +10,33 @@
   "units": 23.65
  },
  "picks": [
+  {
+   "id": "469",
+   "published_at": "2026-12-11T16:59:04Z",
+   "kickoff": "2026-12-11T19:45:00.000Z",
+   "kind": "simple",
+   "price": 1.98,
+   "stake": 3,
+   "prob": 0.5114,
+   "free": true,
+   "result": null,
+   "legs": [
+    {
+     "home": "KRC Genk",
+     "away": "Oud-Heverlee Leuven",
+     "league": "Bélgica · Pro League",
+     "market": "Más/Menos Tiempo Completo",
+     "outcome": "Menos",
+     "price": 1.98,
+     "label": "Menos de 3 goles (si hay 3 justos, se devuelve)",
+     "mtype": "totals",
+     "handicap": 3.0,
+     "sport": "soccer",
+     "score": null
+    }
+   ],
+   "analysis": "✅ <b>A favor:</b>\n• Cuota en línea con la justa (1.96): no hay regalo de la casa, la decisión se apoya en la forma de los equipos.\nProbabilidad estimada: 51,1%. Para no perder a esta cuota se necesita 50,5%."
+  },
   {
    "id": "465",
    "published_at": "2026-12-10T08:00:32Z",
