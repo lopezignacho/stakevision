@@ -1,15 +1,42 @@
 {
- "updated_at": "2026-12-12T06:07:21.965117+00:00",
+ "updated_at": "2026-12-12T08:40:35.324357+00:00",
  "summary": {
-  "picks": 38,
-  "wins": 24,
+  "picks": 39,
+  "wins": 25,
   "losses": 12,
-  "hit_rate": 0.6667,
-  "yield": 0.1923,
+  "hit_rate": 0.6757,
+  "yield": 0.211,
   "avg_odds": 1.78,
-  "units": 23.65
+  "units": 26.59
  },
  "picks": [
+  {
+   "id": "473",
+   "published_at": "2026-12-12T08:39:36Z",
+   "kickoff": "2026-12-12T16:00:00.000Z",
+   "kind": "simple",
+   "price": 1.65,
+   "stake": 4,
+   "prob": 0.6037,
+   "free": true,
+   "result": null,
+   "legs": [
+    {
+     "home": "WSG Tirol",
+     "away": "SCR Altach",
+     "league": "Austria · Bundesliga",
+     "market": "Más/Menos Equipo 1",
+     "outcome": "Menos",
+     "price": 1.65,
+     "label": "WSG Tirol marca menos de 1.5 goles",
+     "mtype": "teamtotals-team1",
+     "handicap": 1.5,
+     "sport": "soccer",
+     "score": null
+    }
+   ],
+   "analysis": "⚠️ <b>En contra:</b>\n• Paga algo menos que la cuota justa (1.66).\nProbabilidad estimada: 60,4%. Para no perder a esta cuota se necesita 60,6%."
+  },
   {
    "id": "469",
    "published_at": "2026-12-11T16:59:04Z",
@@ -19,7 +46,7 @@
    "stake": 3,
    "prob": 0.5114,
    "free": true,
-   "result": null,
+   "result": "W",
    "legs": [
     {
      "home": "KRC Genk",
@@ -32,7 +59,10 @@
      "mtype": "totals",
      "handicap": 3.0,
      "sport": "soccer",
-     "score": null
+     "score": [
+      0,
+      2
+     ]
     }
    ],
    "analysis": "✅ <b>A favor:</b>\n• Cuota en línea con la justa (1.96): no hay regalo de la casa, la decisión se apoya en la forma de los equipos.\nProbabilidad estimada: 51,1%. Para no perder a esta cuota se necesita 50,5%."
