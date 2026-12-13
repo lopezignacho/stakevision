@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-12T08:41:52.930138+00:00",
+ "updated_at": "2026-12-13T00:35:45.854583+00:00",
  "summary": {
-  "picks": 39,
-  "wins": 25,
+  "picks": 40,
+  "wins": 26,
   "losses": 12,
-  "hit_rate": 0.6757,
-  "yield": 0.211,
+  "hit_rate": 0.6842,
+  "yield": 0.2245,
   "avg_odds": 1.78,
-  "units": 26.59
+  "units": 29.19
  },
  "picks": [
   {
@@ -19,7 +19,7 @@
    "stake": 4,
    "prob": 0.6037,
    "free": true,
-   "result": null,
+   "result": "W",
    "legs": [
     {
      "home": "WSG Tirol",
@@ -32,7 +32,10 @@
      "mtype": "teamtotals-team1",
      "handicap": 1.5,
      "sport": "soccer",
-     "score": null
+     "score": [
+      0,
+      3
+     ]
     }
    ],
    "analysis": "⚠️ <b>En contra:</b>\n• Paga algo menos que la cuota justa (1.66).\nProbabilidad estimada: 60,4%. Para no perder a esta cuota se necesita 60,6%."
