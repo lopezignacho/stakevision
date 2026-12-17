@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-17T18:38:10.166882+00:00",
+ "updated_at": "2026-12-17T22:32:40.670026+00:00",
  "summary": {
-  "picks": 40,
-  "wins": 26,
+  "picks": 41,
+  "wins": 27,
   "losses": 12,
-  "hit_rate": 0.6842,
-  "yield": 0.2245,
+  "hit_rate": 0.6923,
+  "yield": 0.2398,
   "avg_odds": 1.78,
-  "units": 29.19
+  "units": 31.89
  },
  "picks": [
   {
@@ -19,7 +19,7 @@
    "stake": 3,
    "prob": 0.5299,
    "free": true,
-   "result": null,
+   "result": "W",
    "legs": [
     {
      "home": "PFC CSKA Sofia",
@@ -32,7 +32,10 @@
      "mtype": "totals",
      "handicap": 3.0,
      "sport": "soccer",
-     "score": null
+     "score": [
+      4,
+      1
+     ]
     }
    ],
    "analysis": "✅ <b>A favor:</b>\n• Cuota en línea con la justa (1.89): no hay regalo de la casa, la decisión se apoya en la forma de los equipos.\nProbabilidad estimada: 53,0%. Para no perder a esta cuota se necesita 52,6%."
