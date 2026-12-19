@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-19T20:29:35.719275+00:00",
+ "updated_at": "2026-12-19T23:23:59.322157+00:00",
  "summary": {
-  "picks": 41,
+  "picks": 42,
   "wins": 27,
   "losses": 12,
   "hit_rate": 0.6923,
@@ -19,7 +19,7 @@
    "stake": 4,
    "prob": 0.5741,
    "free": true,
-   "result": null,
+   "result": "V",
    "legs": [
     {
      "home": "FC Utrecht",
@@ -32,7 +32,10 @@
      "mtype": "spreads",
      "handicap": 0.0,
      "sport": "soccer",
-     "score": null
+     "score": [
+      0,
+      0
+     ]
     }
    ],
    "analysis": "⚠️ <b>En contra:</b>\n• Paga algo menos que la cuota justa (1.74).\nProbabilidad estimada: 57,4%. Para no perder a esta cuota se necesita 58,1%."
