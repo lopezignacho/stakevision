@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T07:58:48.544771+00:00",
+ "updated_at": "2026-12-20T14:21:50.555111+00:00",
  "summary": {
   "picks": 42,
   "wins": 27,
@@ -10,6 +10,33 @@
   "units": 31.89
  },
  "picks": [
+  {
+   "id": "498",
+   "published_at": "2026-12-20T14:21:43Z",
+   "kickoff": "2026-12-20T17:30:00.000Z",
+   "kind": "simple",
+   "price": 1.78,
+   "stake": 3,
+   "prob": 0.568,
+   "free": true,
+   "result": null,
+   "legs": [
+    {
+     "home": "Union Saint-Gilloise",
+     "away": "Club Brugge",
+     "league": "Bélgica · Pro League",
+     "market": "Más/Menos Tiempo Completo",
+     "outcome": "Más",
+     "price": 1.78,
+     "label": "Más de 3 goles (si hay 3 justos, se devuelve)",
+     "mtype": "totals",
+     "handicap": 3.0,
+     "sport": "soccer",
+     "score": null
+    }
+   ],
+   "analysis": "✅ <b>A favor:</b>\n• Cuota en línea con la justa (1.76): no hay regalo de la casa, la decisión se apoya en la forma de los equipos.\nProbabilidad estimada: 56,8%. Para no perder a esta cuota se necesita 56,2%."
+  },
   {
    "id": "493",
    "published_at": "2026-12-19T12:58:16Z",
