@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-20T18:38:40.127975+00:00",
+ "updated_at": "2026-12-20T21:57:42.421929+00:00",
  "summary": {
-  "picks": 42,
-  "wins": 27,
+  "picks": 43,
+  "wins": 28,
   "losses": 12,
-  "hit_rate": 0.6923,
-  "yield": 0.2398,
+  "hit_rate": 0.7,
+  "yield": 0.2517,
   "avg_odds": 1.78,
-  "units": 31.89
+  "units": 34.23
  },
  "picks": [
   {
@@ -19,7 +19,7 @@
    "stake": 3,
    "prob": 0.568,
    "free": true,
-   "result": null,
+   "result": "W",
    "legs": [
     {
      "home": "Union Saint-Gilloise",
@@ -32,7 +32,10 @@
      "mtype": "totals",
      "handicap": 3.0,
      "sport": "soccer",
-     "score": null
+     "score": [
+      2,
+      2
+     ]
     }
    ],
    "analysis": "✅ <b>A favor:</b>\n• Cuota en línea con la justa (1.76): no hay regalo de la casa, la decisión se apoya en la forma de los equipos.\nProbabilidad estimada: 56,8%. Para no perder a esta cuota se necesita 56,2%."
