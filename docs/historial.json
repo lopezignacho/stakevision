@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T03:58:55.251269+00:00",
+ "updated_at": "2026-12-22T11:18:54.525021+00:00",
  "summary": {
   "picks": 43,
   "wins": 28,
@@ -10,6 +10,33 @@
   "units": 34.23
  },
  "picks": [
+  {
+   "id": "512",
+   "published_at": "2026-12-22T11:18:44Z",
+   "kickoff": "2026-12-22T20:45:00.000Z",
+   "kind": "simple",
+   "price": 1.67,
+   "stake": 4,
+   "prob": 0.5932,
+   "free": true,
+   "result": null,
+   "legs": [
+    {
+     "home": "Sporting CP",
+     "away": "Estoril Praia",
+     "league": "Portugal · Liga Portugal",
+     "market": "Hándicap Asiático",
+     "outcome": "2",
+     "price": 1.67,
+     "label": "Estoril Praia gana, empata o pierde por 2 goles como máximo",
+     "mtype": "spreads",
+     "handicap": -2.5,
+     "sport": "soccer",
+     "score": null
+    }
+   ],
+   "analysis": "⚠️ <b>En contra:</b>\n• Paga algo menos que la cuota justa (1.69).\nProbabilidad estimada: 59,3%. Para no perder a esta cuota se necesita 59,9%."
+  },
   {
    "id": "498",
    "published_at": "2026-12-20T14:21:43Z",
