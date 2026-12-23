@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-22T22:58:08.635494+00:00",
+ "updated_at": "2026-12-23T03:12:35.363442+00:00",
  "summary": {
-  "picks": 43,
-  "wins": 28,
+  "picks": 44,
+  "wins": 29,
   "losses": 12,
-  "hit_rate": 0.7,
-  "yield": 0.2517,
+  "hit_rate": 0.7073,
+  "yield": 0.2636,
   "avg_odds": 1.78,
-  "units": 34.23
+  "units": 36.91
  },
  "picks": [
   {
@@ -19,7 +19,7 @@
    "stake": 4,
    "prob": 0.5932,
    "free": true,
-   "result": null,
+   "result": "W",
    "legs": [
     {
      "home": "Sporting CP",
@@ -32,7 +32,10 @@
      "mtype": "spreads",
      "handicap": -2.5,
      "sport": "soccer",
-     "score": null
+     "score": [
+      3,
+      1
+     ]
     }
    ],
    "analysis": "⚠️ <b>En contra:</b>\n• Paga algo menos que la cuota justa (1.69).\nProbabilidad estimada: 59,3%. Para no perder a esta cuota se necesita 59,9%."
