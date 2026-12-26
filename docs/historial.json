@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-26T13:52:14.426086+00:00",
+ "updated_at": "2026-12-26T18:31:01.487837+00:00",
  "summary": {
-  "picks": 44,
+  "picks": 45,
   "wins": 29,
-  "losses": 12,
-  "hit_rate": 0.7073,
-  "yield": 0.2636,
+  "losses": 13,
+  "hit_rate": 0.6905,
+  "yield": 0.2285,
   "avg_odds": 1.78,
-  "units": 36.91
+  "units": 32.91
  },
  "picks": [
   {
@@ -19,7 +19,7 @@
    "stake": 4,
    "prob": 0.5716,
    "free": true,
-   "result": null,
+   "result": "L",
    "legs": [
     {
      "home": "St. Johnstone FC",
@@ -32,7 +32,10 @@
      "mtype": "totals",
      "handicap": 3.0,
      "sport": "soccer",
-     "score": null
+     "score": [
+      2,
+      3
+     ]
     }
    ],
    "analysis": "⚠️ <b>En contra:</b>\n• Paga algo menos que la cuota justa (1.75).\nProbabilidad estimada: 57,2%. Para no perder a esta cuota se necesita 58,1%."
