@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T03:38:00.614334+00:00",
+ "updated_at": "2026-12-29T11:39:48.751698+00:00",
  "summary": {
   "picks": 45,
   "wins": 29,
@@ -10,6 +10,33 @@
   "units": 32.91
  },
  "picks": [
+  {
+   "id": "533",
+   "published_at": "2026-12-29T11:39:41Z",
+   "kickoff": "2026-12-29T20:45:00.000Z",
+   "kind": "simple",
+   "price": 1.85,
+   "stake": 3,
+   "prob": 0.5419,
+   "free": true,
+   "result": null,
+   "legs": [
+    {
+     "home": "SL Benfica",
+     "away": "Sporting CP",
+     "league": "Portugal · Liga Portugal",
+     "market": "Más/Menos Tiempo Completo",
+     "outcome": "Más",
+     "price": 1.85,
+     "label": "Más de 3 goles (si hay 3 justos, se devuelve)",
+     "mtype": "totals",
+     "handicap": 3.0,
+     "sport": "soccer",
+     "score": null
+    }
+   ],
+   "analysis": "✅ <b>A favor:</b>\n• Cuota en línea con la justa (1.84): no hay regalo de la casa, la decisión se apoya en la forma de los equipos.\nProbabilidad estimada: 54,2%. Para no perder a esta cuota se necesita 54,1%."
+  },
   {
    "id": "522",
    "published_at": "2026-12-26T13:50:47Z",
