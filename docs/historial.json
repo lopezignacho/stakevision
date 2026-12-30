@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-29T19:12:23.956527+00:00",
+ "updated_at": "2026-12-30T00:38:45.450454+00:00",
  "summary": {
-  "picks": 45,
-  "wins": 29,
+  "picks": 46,
+  "wins": 30,
   "losses": 13,
-  "hit_rate": 0.6905,
-  "yield": 0.2285,
+  "hit_rate": 0.6977,
+  "yield": 0.2412,
   "avg_odds": 1.78,
-  "units": 32.91
+  "units": 35.46
  },
  "picks": [
   {
@@ -19,7 +19,7 @@
    "stake": 3,
    "prob": 0.5419,
    "free": true,
-   "result": null,
+   "result": "W",
    "legs": [
     {
      "home": "SL Benfica",
@@ -32,7 +32,10 @@
      "mtype": "totals",
      "handicap": 3.0,
      "sport": "soccer",
-     "score": null
+     "score": [
+      3,
+      1
+     ]
     }
    ],
    "analysis": "✅ <b>A favor:</b>\n• Cuota en línea con la justa (1.84): no hay regalo de la casa, la decisión se apoya en la forma de los equipos.\nProbabilidad estimada: 54,2%. Para no perder a esta cuota se necesita 54,1%."
