@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T06:48:44.371674+00:00",
+ "updated_at": "2027-01-02T14:07:39.461240+00:00",
  "summary": {
   "picks": 48,
   "wins": 32,
@@ -10,6 +10,33 @@
   "units": 40.86
  },
  "picks": [
+  {
+   "id": "549",
+   "published_at": "2027-01-02T14:07:28Z",
+   "kickoff": "2027-01-02T20:00:00.000Z",
+   "kind": "simple",
+   "price": 1.95,
+   "stake": 3,
+   "prob": 0.5068,
+   "free": true,
+   "result": null,
+   "legs": [
+    {
+     "home": "ESTAC Troyes",
+     "away": "Stade Rennais FC",
+     "league": "Francia · Ligue 1",
+     "market": "Más/Menos Tiempo Completo",
+     "outcome": "Más",
+     "price": 1.95,
+     "label": "Más de 3 goles (si hay 3 justos, se devuelve)",
+     "mtype": "totals",
+     "handicap": 3.0,
+     "sport": "soccer",
+     "score": null
+    }
+   ],
+   "analysis": "⚠️ <b>En contra:</b>\n• Paga algo menos que la cuota justa (1.97).\nProbabilidad estimada: 50,7%. Para no perder a esta cuota se necesita 51,3%."
+  },
   {
    "id": "544",
    "published_at": "2027-01-01T18:48:09Z",
