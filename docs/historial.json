@@ -1,13 +1,13 @@
 {
- "updated_at": "2027-01-01T18:49:37.139846+00:00",
+ "updated_at": "2027-01-02T00:23:07.802394+00:00",
  "summary": {
-  "picks": 47,
-  "wins": 31,
+  "picks": 48,
+  "wins": 32,
   "losses": 13,
-  "hit_rate": 0.7045,
-  "yield": 0.2534,
+  "hit_rate": 0.7111,
+  "yield": 0.2636,
   "avg_odds": 1.78,
-  "units": 38.26
+  "units": 40.86
  },
  "picks": [
   {
@@ -19,7 +19,7 @@
    "stake": 4,
    "prob": 0.5948,
    "free": true,
-   "result": null,
+   "result": "W",
    "legs": [
     {
      "home": "Leeds United",
@@ -32,7 +32,10 @@
      "mtype": "totals",
      "handicap": 2.0,
      "sport": "soccer",
-     "score": null
+     "score": [
+      3,
+      1
+     ]
     }
    ],
    "analysis": "⚠️ <b>En contra:</b>\n• Paga algo menos que la cuota justa (1.68).\nProbabilidad estimada: 59,5%. Para no perder a esta cuota se necesita 60,6%."
